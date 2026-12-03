@@ -4,171 +4,146 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Kasboek - Privacy Policy</title>
-        <style>
-            body {
-                background-color: #ffffff;
-                color: #333333;
-                font-family: Arial, sans-serif;
-                margin: 0;
-                padding: 20px;
-            }
-
-            a {
-                color: #007afe;
-            }
-
-            h1,
-            h2,
-            h3,
-            h4,
-            h5,
-            h6 {
-                color: #333333;
-            }
-
-            .container {
-                max-width: 860px;
-                margin: 0 auto;
-            }
-
-            p {
-                line-height: 1.6;
-                margin-bottom: 20px;
-            }
-
-            ul {
-                margin-bottom: 20px;
-            }
-
-            @media (max-width: 600px) {
-                body {
-                    padding: 10px;
-                }
-            }
-        </style>
+        <link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl-privacy-policy.html" />
+        <link rel="stylesheet" href="pages.css" />
     </head>
     <body>
-        <div class="container">
+        <main>
+            <div class="top">
+                <strong>Kasboek</strong>
+                <a href="nl-privacy-policy.html" hreflang="nl">Nederlands</a>
+            </div>
+
             <h1>Privacy Policy</h1>
-            <p><strong>Last updated:</strong> 2026-01-10</p>
+            <p class="muted">Last updated: 3 December 2026 · Kasboek 3.0 and later</p>
 
+            <div class="card">
+                <p><strong>In short</strong></p>
+                <ul>
+                    <li>Everything you enter is stored on your phone. You don't need an account.</li>
+                    <li>On iPhone, a backup is kept in your own iCloud. We can't see it.</li>
+                    <li>
+                        The app sends a few anonymous usage counts to Firebase Analytics, never your
+                        amounts, names, categories or notes.
+                    </li>
+                    <li>No ads, no tracking, and no data is sold.</li>
+                </ul>
+            </div>
+
+            <h2>1. Who we are</h2>
             <p>
-                Kasboek ("we," "us," or "our") is a personal finance app designed
-                for manual tracking of income, expenses, and savings. This
-                Privacy Policy explains what we collect, how we use it, and the
-                choices you have.
+                Kasboek is a money tracker for entering income and expenses by hand, made by an
+                independent developer in the Netherlands. In this policy "we" means the developer
+                of Kasboek. You can reach us at
+                <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>.
             </p>
 
-            <h2>1. Local-First Data</h2>
+            <h2>2. The data you enter</h2>
             <p>
-                By default, your data is stored locally on your device. If you
-                do not create an account, your data stays on your device. If you
-                uninstall the app, your local data is removed.
+                Transactions, categories, accounts, budgets, repeating payments and settings are
+                stored only on your phone. They are not sent to us or to a server of ours. If you
+                delete the app, this data is removed from the phone.
+            </p>
+            <p>
+                In Settings › Personal data &amp; privacy, <strong>Delete all data</strong> removes all of it at
+                once. On iPhone this also deletes the automatic backups in iCloud.
             </p>
 
-            <h2>2. Information We Collect</h2>
-
-            <h3>a. Account Information (optional)</h3>
-            <p>
-                If you choose to create an account, we use Firebase
-                Authentication and collect:
-            </p>
-            <ul>
-                <li>Email address and authentication credentials.</li>
-            </ul>
-
-            <h3>b. Financial Data (optional cloud sync)</h3>
-            <p>
-                If you enable cloud backup, we store your data in Firebase
-                Firestore, which may include:
-            </p>
-            <ul>
-                <li>Transactions you enter</li>
-                <li>Categories and budgeting details</li>
-                <li>App settings related to your financial data</li>
-            </ul>
-
-            <h3>c. Usage & Diagnostics</h3>
-            <p>
-                We use Firebase Analytics to understand how the app is used and
-                improve it. This may include device information, feature usage,
-                and interaction events.
-            </p>
-
-            <h3>d. Advertising Data</h3>
-            <p>
-                We use Google AdMob to display ads. AdMob may collect device
-                identifiers and other data for ad delivery and measurement, in
-                accordance with Google’s policies.
-            </p>
-
-            <h2>3. How We Use Your Information</h2>
-            <ul>
-                <li>To provide app features and calculations</li>
-                <li>To enable optional cloud backup and sync</li>
-                <li>To improve the app through analytics</li>
-                <li>To show ads and manage ad-free access</li>
-            </ul>
-
-            <h2>4. Export & Import</h2>
-            <p>
-                You can export your data as a JSON backup, and export
-                transactions as a CSV file for spreadsheets. CSV exports are for
-                viewing only and cannot be imported back into the app.
-            </p>
-
-            <h2>5. Data Deletion</h2>
-            <p>
-                If you have an account, you can request account deletion from
-                within the app. This removes your cloud data. If you only use
-                local storage, uninstalling the app removes your local data.
-            </p>
-
-            <h2>6. Third-Party Services</h2>
-            <p>
-                We use the following third-party services:
-            </p>
+            <h2>3. Backups</h2>
             <ul>
                 <li>
-                    Firebase (Authentication, Firestore, Analytics):
-                    <a href="https://firebase.google.com/support/privacy"
-                        >https://firebase.google.com/support/privacy</a
-                    >
+                    <strong>iPhone:</strong> the automatic backup keeps a copy of your data in your
+                    own iCloud account, in a hidden folder that only the app can read. It is on by
+                    default and can be turned off in Settings. We have no access to it. Apple stores
+                    it under the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
                 </li>
                 <li>
-                    Google AdMob:
-                    <a href="https://support.google.com/admob/answer/6128543"
-                        >https://support.google.com/admob/answer/6128543</a
-                    >
+                    <strong>Android:</strong> if backup is on in your phone's settings, Android can
+                    include the app's data in the phone's backup to your Google account. Google
+                    stores that backup; we have no access to it.
                 </li>
                 <li>
-                    Google Privacy Policy:
-                    <a href="https://policies.google.com/privacy"
-                        >https://policies.google.com/privacy</a
-                    >
+                    <strong>Export:</strong> you can export a backup (JSON) and your transactions
+                    (CSV). The file goes wherever you choose to save or share it.
                 </li>
             </ul>
 
-            <h2>7. Security</h2>
+            <h2>4. Usage statistics</h2>
             <p>
-                We use industry-standard safeguards to protect your data.
-                However, no method of transmission or storage is 100% secure.
+                The app uses Firebase Analytics, a Google service, to see how many people use it
+                and whether they get started. It logs these events once per installation: the
+                first launch, the first visit to Statistics, and the 1st, 2nd and 5th transaction.
+                Firebase adds standard information:
+            </p>
+            <ul>
+                <li>a random ID for this installation of the app, not your name or email address</li>
+                <li>the device model, operating system, app version and language</li>
+                <li>the country or region, derived from the IP address</li>
+                <li>when the app is opened, and for how long</li>
+            </ul>
+            <p>
+                It never receives amounts, names, categories, notes or anything else you enter. The
+                app does not use the advertising ID, and this data is not linked to you or used for
+                advertising. See
+                <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.
             </p>
 
-            <h2>8. Changes to This Policy</h2>
+            <h2>5. Accounts from earlier versions</h2>
             <p>
-                We may update this Privacy Policy from time to time. Changes
-                will be posted on this page and may also be communicated within
-                the app.
+                Versions before 3.0 let you create an account (Firebase Authentication) and kept
+                your data in the cloud (Firebase Firestore). Kasboek 3.0 no longer creates accounts.
+            </p>
+            <ul>
+                <li>
+                    If you were signed in, the first launch of 3.0 copies your account's data to the
+                    phone and signs you out. The account is read, not changed.
+                </li>
+                <li>
+                    <strong>Get data from my account</strong> in Settings lets you sign in once to
+                    copy an old account to a phone. Your email address and password are sent to
+                    Firebase only for that sign-in.
+                </li>
+                <li>
+                    The account and its data stay in the cloud until you delete them: in the app
+                    under Settings › Personal data &amp; privacy › <strong>Delete an old account</strong>, or with
+                    the <a href="delete-user-data.html">account deletion form</a>. This removes the
+                    account, its email address and everything stored in it.
+                </li>
+            </ul>
+
+            <h2>6. Reminders</h2>
+            <p>
+                The daily reminder and the reminders for repeating payments are scheduled on your
+                phone. No server is involved.
             </p>
 
-            <h2>9. Contact</h2>
+            <h2>7. What we don't do</h2>
+            <ul>
+                <li>No ads. Versions before 3.0 showed ads from Google AdMob; 3.0 removed them.</li>
+                <li>No tracking across other apps or websites, and no use of the advertising ID.</li>
+                <li>No selling or sharing of your data.</li>
+                <li>No connection to your bank.</li>
+            </ul>
+
+            <h2>8. Your rights</h2>
             <p>
-                If you have questions about this Privacy Policy, contact us at:
-                <a href="mailto:info.developds@gmail.com"
-                    >info.developds@gmail.com</a
-                >.
+                You can ask us which data about you we hold, and ask for it to be corrected or
+                deleted, by emailing
+                <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>. The data you
+                enter is only on your phone, so we can't see or change it, but you can delete it
+                yourself at any time. If you are unhappy with how your data is handled, you can
+                complain to the Dutch Data Protection Authority,
+                <a href="https://www.autoriteitpersoonsgegevens.nl/en">Autoriteit Persoonsgegevens</a>.
             </p>
-        </div>
+
+            <h2>9. Changes</h2>
+            <p>If this policy changes, the new version is published on this page with a new date.</p>
+
+            <footer class="muted">
+                <a href="terms-and-conditions.html">Terms and Conditions</a> ·
+                <a href="support.html">Support</a> ·
+                <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>
+            </footer>
+        </main>
     </body>
 </html>

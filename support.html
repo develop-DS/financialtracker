@@ -4,121 +4,156 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Kasboek - Support</title>
-        <style>
-            body {
-                background: #ffffff;
-                color: #222222;
-                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-                margin: 0;
-                padding: 24px;
-            }
-
-            .container {
-                margin: 0 auto;
-                max-width: 860px;
-            }
-
-            h1 {
-                font-size: 32px;
-                line-height: 1.2;
-                margin-bottom: 12px;
-            }
-
-            h2 {
-                font-size: 20px;
-                line-height: 1.35;
-                margin-top: 28px;
-                margin-bottom: 8px;
-            }
-
-            p {
-                font-size: 16px;
-                line-height: 1.6;
-                margin: 0 0 14px;
-            }
-
-            a {
-                color: #007afe;
-                text-decoration: none;
-            }
-
-            a:hover {
-                text-decoration: underline;
-            }
-
-            .muted {
-                color: #666666;
-            }
-
-            @media (max-width: 600px) {
-                body {
-                    padding: 16px;
-                }
-
-                h1 {
-                    font-size: 28px;
-                }
-            }
-        </style>
+        <link rel="stylesheet" href="pages.css" />
     </head>
     <body>
-        <div class="container">
-            <h1>Kasboek - Support & FAQ</h1>
-            <p class="muted">Last updated: February 2026</p>
+        <main>
+            <div class="top">
+                <strong>Kasboek</strong>
+                <a href="mailto:info.developds@gmail.com">Contact</a>
+            </div>
 
-            <h2>1. How do I add a transaction?</h2>
+            <h1>Support</h1>
+            <p class="muted">Kasboek 3.0 for iPhone and Android</p>
+
+            <div class="card">
+                <p>
+                    Can't find your answer here? Email
+                    <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>, or use
+                    <strong>Send feedback</strong> in the app's Settings. Questions in English or
+                    Dutch are both fine.
+                </p>
+            </div>
+
+            <h2>Getting started</h2>
+
+            <h3>How do I add a transaction?</h3>
             <p>
-                Open Home and tap the blue <strong>+</strong> button. Select income or expense,
-                fill in the amount and category, then save.
+                Tap <strong>+</strong> on Home, type the amount and pick a category. You can change
+                the date and account on the same screen.
             </p>
 
-            <h2>2. How do I edit or remove a transaction?</h2>
+            <h3>How do I change or delete a transaction?</h3>
+            <p>Tap it in any list to open it. Change what you need and save, or delete it with the bin icon.</p>
+
+            <h3>How do budgets work?</h3>
             <p>
-                Open a transaction from a list (Home, Transactions, or category details), make your
-                changes, and save. To remove it, use the delete action on the transaction screen.
+                On Home, tap <strong>Edit budget</strong> to set a monthly limit per category. Your
+                month can start on any day, for example the day your salary comes in: set it with
+                <strong>Month starts on day</strong> in the same screen.
             </p>
 
-            <h2>3. How do budget cycles work?</h2>
+            <h3>How do repeating payments work?</h3>
             <p>
-                A cycle is your monthly budget window based on your selected start day. Home and
-                Insights show values for the selected cycle in the header date range.
+                When adding a transaction, turn on <strong>Repeat</strong>. It then repeats on the
+                same day each month. Repeats are never added automatically: Home shows which
+                payments are still coming this month, and you add them with one tap when they
+                happen.
             </p>
 
-            <h2>4. How do I update budgets and categories?</h2>
+            <h3>What are accounts?</h3>
             <p>
-                Go to Home and tap <strong>Edit Budget</strong> to update limits. For category
-                management, open Settings and tap <strong>Edit All Categories</strong>.
+                Accounts are where your money is: your bank account, savings, investments, cash,
+                loans and credit cards. Add them on the <strong>Wealth</strong> tab. You can move
+                money between them, update a balance to match your bank, and follow your net worth
+                over time.
             </p>
 
-            <h2>5. Why are Insights locked?</h2>
+            <h2>Your data</h2>
+
+            <h3>Where is my data stored?</h3>
             <p>
-                Insights are unlocked by watching a short rewarded video. Initial unlock is 48 hours.
-                Each extension adds 72 hours.
+                On your phone. Kasboek 3.0 doesn't need an account and works without an internet
+                connection. See the <a href="privacy-policy.html">Privacy Policy</a> for details.
             </p>
 
-            <h2>6. Can I use the app offline?</h2>
+            <h3>How do I keep a backup?</h3>
+            <ul>
+                <li>
+                    <strong>iPhone:</strong> the automatic backup keeps a copy in your own iCloud. It
+                    is on by default; you can check it in Settings. iCloud Drive must be on in your
+                    phone's settings.
+                </li>
+                <li>
+                    <strong>Android:</strong> your phone's own backup to Google can include the
+                    app's data. For a copy you control, use <strong>Export backup (JSON)</strong> in
+                    Settings now and then.
+                </li>
+            </ul>
+
+            <h3>How do I move to a new phone?</h3>
+            <ul>
+                <li>
+                    <strong>iPhone:</strong> sign in to the same iCloud account and install Kasboek.
+                    When it starts, it offers to restore your latest backup.
+                </li>
+                <li>
+                    <strong>Any phone:</strong> export a backup on the old phone, put the file on the
+                    new one, then choose <strong>Used the app before?</strong> ›
+                    <strong>Restore a backup file</strong> when the app starts, or
+                    <strong>Import backup (JSON)</strong> in Settings.
+                </li>
+            </ul>
+
+            <h3>Can I open my data in a spreadsheet?</h3>
             <p>
-                Yes. You can continue adding and editing data offline. Sync continues when your
-                connection is available again.
+                Yes: <strong>Export transactions (CSV)</strong> in Settings. A CSV file is for
+                spreadsheets only and can't be imported back into the app; use the JSON backup for
+                that.
             </p>
 
-            <h2>7. How do I change language, currency, or theme?</h2>
+            <h3>How do I delete all my data?</h3>
             <p>
-                Open Settings to change app language, currency symbol, and appearance (Light, Dark,
-                or System).
+                Settings › Personal data &amp; privacy › <strong>Delete all data</strong>. This
+                removes everything from the phone and, on iPhone, the backups in iCloud. It can't be
+                undone, so export a backup first if you might want it later.
             </p>
 
-            <h2>8. How does account sign-in and backup work?</h2>
+            <h2>Accounts from earlier versions</h2>
+
+            <h3>I had an account. Where is my data?</h3>
             <p>
-                You can sign in from Settings to use cloud backup. Local data can also be exported
-                as JSON backup and transactions as CSV.
+                If you were signed in, the first time you open 3.0 it copies everything from your
+                account to the phone and signs you out. On a new phone, or if that didn't happen,
+                use <strong>Get data from my account</strong> in Settings, or
+                <strong>Used the app before?</strong> when the app starts, and sign in once with
+                your old email and password.
             </p>
 
-            <h2>Need help?</h2>
+            <h3>How do I delete my old account?</h3>
             <p>
-                Contact support at
-                <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>.
+                In the app: Settings › Personal data &amp; privacy ›
+                <strong>Delete an old account</strong>. Or use the
+                <a href="delete-user-data.html">account deletion form</a>. The data on your phone
+                stays.
             </p>
-        </div>
+
+            <h3>I forgot the password of my old account.</h3>
+            <p>
+                On the sign-in screen, tap the link to reset your password. You'll get an email with
+                a link to set a new one.
+            </p>
+
+            <h2>Settings</h2>
+
+            <h3>How do I change the currency, language or appearance?</h3>
+            <p>
+                In Settings. The app is in English and Dutch, and has a light and a dark mode, or
+                follows your phone.
+            </p>
+
+            <h3>How do reminders work?</h3>
+            <p>
+                In Settings you can turn on a <strong>Daily reminder</strong> at a time you choose,
+                and a reminder on the day a repeating payment is due. Kasboek needs permission to
+                send notifications for this.
+            </p>
+
+            <footer class="muted">
+                <a href="privacy-policy.html">Privacy Policy</a> ·
+                <a href="terms-and-conditions.html">Terms and Conditions</a> ·
+                <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>
+            </footer>
+        </main>
     </body>
 </html>
