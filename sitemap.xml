@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/" />
+        <xhtml:link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://develop-ds.github.io/financialtracker/" />
+    </url>
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/nl/</loc>
+        <lastmod>2026-12-03</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/" />
+        <xhtml:link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl/" />
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://develop-ds.github.io/financialtracker/" />
+    </url>
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/support.html</loc>
+        <lastmod>2026-12-03</lastmod>
+    </url>
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/privacy-policy.html</loc>
+        <lastmod>2026-12-03</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/privacy-policy.html" />
+        <xhtml:link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl-privacy-policy.html" />
+    </url>
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/nl-privacy-policy.html</loc>
+        <lastmod>2026-12-03</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/privacy-policy.html" />
+        <xhtml:link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl-privacy-policy.html" />
+    </url>
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/terms-and-conditions.html</loc>
+        <lastmod>2026-12-03</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/terms-and-conditions.html" />
+        <xhtml:link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl-terms-and-conditions.html" />
+    </url>
+    <url>
+        <loc>https://develop-ds.github.io/financialtracker/nl-terms-and-conditions.html</loc>
+        <lastmod>2026-12-03</lastmod>
+        <xhtml:link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/terms-and-conditions.html" />
+        <xhtml:link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl-terms-and-conditions.html" />
+    </url>
+</urlset>

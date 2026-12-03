@@ -1,105 +1,199 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kasboek: Manual Tracker</title>
-    <meta
-      name="description"
-      content="Kasboek: Manual Tracker helps you record income and expenses manually, stay organized, and keep a clear overview of your finances."
-    />
-    <style>
-      :root {
-        --bg: #f7f7f8;
-        --fg: #111;
-        --muted: #555;
-        --card: #fff;
-        --accent: #007afe;
-        --border: #e6e6e6;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial,
-          sans-serif;
-        background: var(--bg);
-        color: var(--fg);
-      }
-      .container {
-        max-width: 880px;
-        margin: 0 auto;
-        padding: 40px 20px 60px;
-      }
-      header {
-        padding: 12px 0 24px;
-      }
-      h1 {
-        margin: 0 0 8px;
-        font-size: 32px;
-        letter-spacing: -0.5px;
-      }
-      p {
-        margin: 0 0 16px;
-        color: var(--muted);
-        line-height: 1.6;
-      }
-      .card {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 20px;
-        margin: 16px 0;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
-      }
-      .links a {
-        display: inline-block;
-        margin-right: 16px;
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: 600;
-      }
-      .links a:hover {
-        text-decoration: underline;
-      }
-      footer {
-        margin-top: 24px;
-        font-size: 14px;
-        color: var(--muted);
-      }
-    </style>
-  </head>
-  <body>
-    <div class="container">
-      <header>
-        <h1>Kasboek: Manual Tracker</h1>
-        <p>
-          A simple way to record income and expenses manually, stay organized,
-          and keep a clear overview of your finances.
-        </p>
-      </header>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Kasboek – Money tracker and budget app for iPhone and Android</title>
+        <meta
+            name="description"
+            content="Kasboek is a free money tracker for entering income and expenses by hand. Monthly budgets, statistics, accounts and net worth. No bank connection and no account."
+        />
+        <link rel="canonical" href="https://develop-ds.github.io/financialtracker/" />
+        <link rel="alternate" hreflang="en" href="https://develop-ds.github.io/financialtracker/" />
+        <link rel="alternate" hreflang="nl" href="https://develop-ds.github.io/financialtracker/nl/" />
+        <link rel="alternate" hreflang="x-default" href="https://develop-ds.github.io/financialtracker/" />
 
-      <div class="card">
-        <h2>Key Features</h2>
-        <p>
-          Manual entry, categories, balance overview, and a clear transaction
-          history designed for simplicity and speed.
-        </p>
-      </div>
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Kasboek" />
+        <meta property="og:locale" content="en_GB" />
+        <meta property="og:locale:alternate" content="nl_NL" />
+        <meta property="og:title" content="Kasboek – Know where your money goes" />
+        <meta
+            property="og:description"
+            content="A free money tracker for iPhone and Android. Enter income and expenses by hand, set monthly budgets and follow your net worth. No bank connection, no account."
+        />
+        <meta property="og:url" content="https://develop-ds.github.io/financialtracker/" />
+        <meta property="og:image" content="https://develop-ds.github.io/financialtracker/images/og-en.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Kasboek app icon next to the Home and Statistics screens" />
+        <meta name="twitter:card" content="summary_large_image" />
 
-      <div class="card">
-        <h2>Support</h2>
-        <p>Email: info.developds@gmail.com</p>
-        <div class="links">
-          <a href="https://develop-ds.github.io/financialtracker/privacy-policy.html">Privacy Policy</a>
-          <a href="https://develop-ds.github.io/financialtracker/terms-and-conditions.html">Terms & Conditions</a>
-        </div>
-      </div>
+        <meta name="apple-itunes-app" content="app-id=6461769953" />
+        <meta name="theme-color" content="#faf9f5" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+        <link rel="icon" href="favicon.png" type="image/png" sizes="48x48" />
+        <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+        <link rel="manifest" href="site.webmanifest" />
+        <link rel="stylesheet" href="pages.css" />
 
-      <footer>
-        © 2026 Develop DS
-      </footer>
-    </div>
-  </body>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "MobileApplication",
+                "name": "Kasboek",
+                "alternateName": "Kasboek: Manual Tracker",
+                "description": "A money tracker for entering income and expenses by hand, with monthly budgets, statistics, accounts and net worth. No bank connection and no account.",
+                "url": "https://develop-ds.github.io/financialtracker/",
+                "image": "https://develop-ds.github.io/financialtracker/icon-512.png",
+                "applicationCategory": "FinanceApplication",
+                "operatingSystem": "iOS, Android",
+                "inLanguage": ["en", "nl"],
+                "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+                "installUrl": [
+                    "https://apps.apple.com/app/id6461769953",
+                    "https://play.google.com/store/apps/details?id=com.financialtracker"
+                ],
+                "screenshot": [
+                    "https://develop-ds.github.io/financialtracker/images/screens/en-1-home.jpg",
+                    "https://develop-ds.github.io/financialtracker/images/screens/en-2-add.jpg",
+                    "https://develop-ds.github.io/financialtracker/images/screens/en-3-statistics.jpg",
+                    "https://develop-ds.github.io/financialtracker/images/screens/en-4-networth.jpg"
+                ],
+                "author": { "@type": "Organization", "name": "Develop DS", "email": "info.developds@gmail.com" }
+            }
+        </script>
+    </head>
+    <body class="home">
+        <main>
+            <div class="top">
+                <span class="brand"><img src="favicon.png" alt="" width="32" height="32" />Kasboek</span>
+                <a href="nl/" hreflang="nl" lang="nl">Nederlands</a>
+            </div>
+
+            <header class="hero">
+                <img class="icon" src="icon-192.png" alt="Kasboek app icon" width="96" height="96" />
+                <h1>Kasboek</h1>
+                <p class="tagline">Know where your money goes</p>
+                <p>
+                    A money tracker for entering income and expenses by hand, on iPhone and Android.
+                    No bank connection and no account: your data stays on your phone.
+                </p>
+                <div class="badges">
+                    <a href="https://apps.apple.com/app/id6461769953">
+                        <img src="images/badges/app-store.svg" alt="Download on the App Store" width="144" height="48" />
+                    </a>
+                    <a href="https://play.google.com/store/apps/details?id=com.financialtracker">
+                        <img src="images/badges/google-play.svg" alt="Get it on Google Play" width="162" height="48" />
+                    </a>
+                </div>
+                <p class="small">Free · English and Dutch</p>
+            </header>
+
+            <ul class="screens">
+                <li>
+                    <figure>
+                        <img src="images/screens/en-1-home.jpg" alt="Home: what is left of this month's budget, income, expenses and accounts" width="600" height="1300" loading="lazy" />
+                        <figcaption>Always know what's left this month</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/screens/en-2-add.jpg" alt="Adding an expense of 12.50 in Dining Out with the keypad" width="600" height="1300" loading="lazy" />
+                        <figcaption>Add an expense in seconds</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/screens/en-3-statistics.jpg" alt="Statistics: spending per month and per category" width="600" height="1300" loading="lazy" />
+                        <figcaption>See where your money goes</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/screens/en-4-networth.jpg" alt="Net worth over time, per account" width="600" height="1300" loading="lazy" />
+                        <figcaption>Watch your net worth grow</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/screens/en-5-account.jpg" alt="An account's balance over time and its transactions" width="600" height="1300" loading="lazy" />
+                        <figcaption>Follow every account's balance</figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="images/screens/en-6-upcoming.jpg" alt="Upcoming payments this month" width="600" height="1300" loading="lazy" />
+                        <figcaption>Know which payments are coming</figcaption>
+                    </figure>
+                </li>
+            </ul>
+
+            <section class="section">
+                <h2>What it does</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Quick to add</h3>
+                        <p>The keypad opens right away and your most used categories come first. Date, account and a note are optional.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Monthly budgets</h3>
+                        <p>Set a limit per category and see what is left. Your month can start on any day, such as payday.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Statistics</h3>
+                        <p>Income and spending per month or year, needs and wants, what you saved, and totals per category.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Accounts and net worth</h3>
+                        <p>Bank accounts, savings, investments, cash, loans and credit cards, with transfers and your net worth over time.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Repeating payments</h3>
+                        <p>Rent and subscriptions show up as upcoming each month. Nothing is added automatically; you add them with one tap.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Your own way</h3>
+                        <p>Your own categories, icons and colours, light and dark mode, any currency, and optional reminders.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Your data stays with you</h2>
+                <ul>
+                    <li>Everything you enter is stored on your phone. There is no account and no sign-up.</li>
+                    <li>Kasboek doesn't connect to your bank. It works without an internet connection.</li>
+                    <li>On iPhone, a backup is kept in your own iCloud. You can also export a backup or a CSV file.</li>
+                    <li>No ads and no tracking.</li>
+                </ul>
+                <p>Read the <a href="privacy-policy.html">Privacy Policy</a> for the details.</p>
+            </section>
+
+            <section class="section">
+                <h2>Questions</h2>
+                <h3>Is Kasboek free?</h3>
+                <p>Yes. There are no ads, no in-app purchases and no subscriptions.</p>
+                <h3>Why enter everything by hand?</h3>
+                <p>
+                    Typing in what you spend makes you notice it, and it means no bank login is shared
+                    with an app. Adding an expense takes a few seconds.
+                </p>
+                <h3>I used an older version with an account. Is my data still there?</h3>
+                <p>
+                    Yes. Kasboek 3.0 copies it from your account to your phone the first time you open
+                    it, or when you choose <strong>Get data from my account</strong> in Settings.
+                </p>
+                <p>More answers on the <a href="support.html">support page</a>.</p>
+            </section>
+
+            <footer class="muted">
+                <a href="support.html">Support</a> ·
+                <a href="privacy-policy.html">Privacy Policy</a> ·
+                <a href="terms-and-conditions.html">Terms and Conditions</a> ·
+                <a href="mailto:info.developds@gmail.com">info.developds@gmail.com</a>
+                <br />© 2026 Develop DS
+            </footer>
+        </main>
+    </body>
 </html>

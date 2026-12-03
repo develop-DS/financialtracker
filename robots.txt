@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://develop-ds.github.io/financialtracker/sitemap.xml
